@@ -2,4 +2,5 @@ pygame
 SpeechRecognition 
 pyaudio
 pipwin
-vosk pyaudio
+vosk 
+pyaudio
